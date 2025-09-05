@@ -1,0 +1,19 @@
+sif: rnaseq.sif
+bin: /opt/conda/envs/rnaseq/bin
+singularity_bind: "-B $PWD"
+
+# Point these to your chosen reference and STAR index
+genome_fasta: "resources/chr19/GRCh38.primary_assembly.genome.fa.chr19.gz"
+star_genome_dir: "resources/chr19/star_index"
+
+star_index_threads: 8
+star_align_threads: 16
+star_sa_nbases: 10
+limit_bam_sort_ram: 28105999387
+star_quant_gene_counts: true   # only if index was built with GTF
+
+samples:
+  SRR11454668:
+    hkgi_id: "HKGI001"
+    library_id: "LIB001"
+    prefix: "SRR11454668"

@@ -1,0 +1,7 @@
+# Ignore raw FASTQ and BAM outputs
+*.fastq
+*.fastq.gz
+*.bam
+*.sam
+*.bai
+

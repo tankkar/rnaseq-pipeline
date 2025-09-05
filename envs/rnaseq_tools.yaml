@@ -1,0 +1,17 @@
+# envs/rnaseq_tools.yaml
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - star=2.7.10b
+  - samtools=1.17
+  - fastqc=0.12.1
+  - trim-galore=0.6.7
+  - subread=2.0.3  # for featureCounts
+  - multiqc=1.14
+  - r-base=4.3.0
+  - r-deseq2=1.40.0
+  - bioconductor-tximeta
+  - bioconductor-biobase
+  - bioconductor-genomicfeatures
